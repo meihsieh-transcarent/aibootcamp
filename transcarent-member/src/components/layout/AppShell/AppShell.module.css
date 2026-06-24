@@ -1,0 +1,15 @@
+.shell {
+  min-height: 100vh;
+  background-color: var(--color-background-page);
+}
+
+.main {
+  padding-top: 56px;
+  padding-bottom: 72px;
+}
+
+.content {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: var(--spacing-m) var(--spacing-s);
+}

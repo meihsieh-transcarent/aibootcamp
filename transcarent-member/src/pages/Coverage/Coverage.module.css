@@ -1,0 +1,129 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-m);
+}
+
+.pageTitle {
+  font-size: var(--typography-heading4-fontSize);
+  color: var(--color-text-primary);
+}
+
+.tabRow {
+  display: flex;
+  gap: var(--spacing-2xs);
+  overflow-x: auto;
+  padding-bottom: var(--spacing-3xs);
+  scrollbar-width: none;
+}
+.tabRow::-webkit-scrollbar { display: none; }
+
+.tab {
+  flex-shrink: 0;
+  padding: var(--spacing-2xs) var(--spacing-xs);
+  border-radius: var(--border-radius-full);
+  border: var(--border-width-s) solid var(--color-border-subtle);
+  background: var(--color-background-surface);
+  font-family: 'Outfit', sans-serif;
+  font-size: var(--typography-bodySmall-fontSize);
+  font-weight: 600;
+  color: var(--color-text-tertiary);
+  cursor: pointer;
+  transition: all var(--motion-duration-fast);
+  white-space: nowrap;
+}
+
+.tabActive {
+  background-color: var(--color-background-action-primary-default);
+  color: var(--color-text-on-color);
+  border-color: var(--color-background-action-primary-default);
+}
+
+.benefitsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.empty {
+  color: var(--color-text-tertiary);
+  text-align: center;
+  padding: var(--spacing-l) 0;
+}
+
+.benefitCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.benefitHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.benefitLabel {
+  font-weight: 600;
+  font-size: var(--typography-body-fontSize);
+  color: var(--color-text-primary);
+}
+
+.benefitPct {
+  font-size: var(--typography-bodySmall-fontSize);
+  font-weight: 700;
+  color: var(--color-text-secondary);
+}
+
+.benefitFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-2xs);
+}
+
+.benefitUsed {
+  font-size: var(--typography-bodySmall-fontSize);
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+.benefitReset {
+  font-size: var(--fontSize-xs);
+  color: var(--color-text-tertiary);
+}
+
+/* Plan highlights */
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.highlightsTitle {
+  font-size: var(--fontSize-l);
+  color: var(--color-text-primary);
+}
+
+.highlightRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-s) var(--spacing-m);
+}
+
+.highlightBorder {
+  border-bottom: var(--border-width-s) solid var(--color-border-subtle);
+}
+
+.highlightLabel {
+  color: var(--color-text-tertiary);
+  font-size: var(--typography-bodySmall-fontSize);
+}
+
+.highlightValue {
+  font-weight: 700;
+  font-size: var(--typography-body-fontSize);
+  color: var(--color-text-primary);
+}

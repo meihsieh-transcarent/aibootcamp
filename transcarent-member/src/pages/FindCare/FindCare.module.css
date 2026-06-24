@@ -1,0 +1,210 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-m);
+}
+
+.pageTitle {
+  font-size: var(--typography-heading4-fontSize);
+  color: var(--color-text-primary);
+}
+
+.searchWrap {
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  left: var(--spacing-xs);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-icon-tertiary);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  padding: var(--spacing-xs) var(--spacing-xs) var(--spacing-xs) calc(var(--spacing-xs) + 28px);
+  border: var(--border-width-s) solid var(--color-border-input-default);
+  border-radius: var(--border-radius-m);
+  background-color: var(--color-background-surface);
+  font-family: 'Outfit', sans-serif;
+  font-size: var(--typography-body-fontSize);
+  color: var(--color-text-primary);
+  outline: none;
+  transition: border-color var(--motion-duration-fast);
+  box-sizing: border-box;
+}
+
+.searchInput:focus {
+  border-color: var(--color-border-input-interactive);
+  box-shadow: 0 0 0 3px rgba(86, 81, 189, 0.12);
+}
+
+.chips {
+  display: flex;
+  gap: var(--spacing-2xs);
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+.chips::-webkit-scrollbar { display: none; }
+
+.chip {
+  flex-shrink: 0;
+  padding: 4px var(--spacing-xs);
+  border-radius: var(--border-radius-full);
+  border: var(--border-width-s) solid var(--color-border-subtle);
+  background: var(--color-background-surface);
+  font-family: 'Outfit', sans-serif;
+  font-size: var(--fontSize-s);
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--motion-duration-fast);
+}
+
+.chipActive {
+  background-color: var(--color-background-action-primary-default);
+  color: var(--color-text-on-color);
+  border-color: var(--color-background-action-primary-default);
+}
+
+.resultsCount {
+  margin: 0;
+  font-size: var(--fontSize-s);
+  color: var(--color-text-tertiary);
+}
+
+.providerList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.empty {
+  text-align: center;
+  color: var(--color-text-tertiary);
+  padding: var(--spacing-l) 0;
+}
+
+.providerCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.providerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-xs);
+}
+
+.providerInfo {
+  flex: 1;
+}
+
+.providerName {
+  margin: 0 0 2px;
+  font-weight: 700;
+  font-size: var(--typography-body-fontSize);
+  color: var(--color-text-primary);
+}
+
+.providerSpecialty {
+  margin: 0;
+  font-size: var(--typography-bodySmall-fontSize);
+  color: var(--color-text-tertiary);
+}
+
+.providerBadges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--spacing-3xs);
+}
+
+.distanceBadge {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: var(--fontSize-xs);
+  color: var(--color-text-tertiary);
+  font-weight: 600;
+}
+
+.providerMeta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3xs);
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2xs);
+}
+
+.starIcon {
+  color: var(--color-status-warning-900);
+}
+
+.rating {
+  font-size: var(--fontSize-s);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.acceptingDot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--border-radius-full);
+  flex-shrink: 0;
+}
+
+.accepting {
+  background-color: var(--color-status-success-default);
+}
+
+.notAccepting {
+  background-color: var(--color-status-error-default);
+}
+
+.acceptingText {
+  font-size: var(--fontSize-s);
+  color: var(--color-text-tertiary);
+}
+
+.providerAddress {
+  margin: 0;
+  font-size: var(--fontSize-s);
+  color: var(--color-text-tertiary);
+}
+
+.providerActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-2xs);
+  padding-top: var(--spacing-xs);
+  border-top: var(--border-width-s) solid var(--color-border-subtle);
+}
+
+.callLink {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2xs);
+  color: var(--color-text-link);
+  font-size: var(--typography-bodySmall-fontSize);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.savingsNote {
+  font-size: var(--fontSize-xs);
+  color: var(--color-status-success-default);
+  font-weight: 600;
+}

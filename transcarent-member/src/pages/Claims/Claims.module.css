@@ -1,0 +1,225 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-m);
+}
+
+.pageTitle {
+  font-size: var(--typography-heading4-fontSize);
+  color: var(--color-text-primary);
+}
+
+.summaryBar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xs);
+}
+
+.summaryChip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-background-surface);
+  border-radius: var(--border-radius-l);
+  padding: var(--spacing-xs) var(--spacing-2xs);
+  box-shadow: var(--elevation-low);
+  gap: var(--spacing-3xs);
+}
+
+.summaryLabel {
+  font-size: var(--fontSize-xs);
+  color: var(--color-text-tertiary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  text-align: center;
+}
+
+.summaryValue {
+  font-size: var(--fontSize-l);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.summaryGreen {
+  color: var(--color-status-success-default);
+}
+
+.summaryPurple {
+  color: var(--color-text-secondary);
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.filterRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3xs);
+}
+
+.filterLabel {
+  font-size: var(--fontSize-s);
+  font-weight: 600;
+  color: var(--color-text-tertiary);
+}
+
+.chips {
+  display: flex;
+  gap: var(--spacing-2xs);
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+.chips::-webkit-scrollbar { display: none; }
+
+.chip {
+  flex-shrink: 0;
+  padding: 3px var(--spacing-xs);
+  border-radius: var(--border-radius-full);
+  border: var(--border-width-s) solid var(--color-border-subtle);
+  background: var(--color-background-surface);
+  font-family: 'Outfit', sans-serif;
+  font-size: var(--fontSize-s);
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--motion-duration-fast);
+}
+
+.chipActive {
+  background-color: var(--color-background-action-primary-default);
+  color: var(--color-text-on-color);
+  border-color: var(--color-background-action-primary-default);
+}
+
+/* Claims list */
+.claimsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.empty {
+  text-align: center;
+  color: var(--color-text-tertiary);
+  padding: var(--spacing-l) 0;
+}
+
+.claimCard {
+  cursor: pointer;
+  transition: box-shadow var(--motion-duration-normal);
+}
+
+.claimMain {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-xs);
+}
+
+.claimLeft {
+  display: flex;
+  gap: var(--spacing-xs);
+  flex: 1;
+  min-width: 0;
+}
+
+.typeDot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--border-radius-full);
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.claimInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.claimProvider {
+  margin: 0 0 2px;
+  font-weight: 700;
+  font-size: var(--typography-bodySmall-fontSize);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.claimDesc {
+  margin: 0 0 var(--spacing-3xs);
+  font-size: var(--fontSize-s);
+  color: var(--color-text-tertiary);
+}
+
+.claimMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3xs);
+}
+
+.claimNumber {
+  font-size: var(--fontSize-xs);
+  color: var(--color-text-tertiary);
+}
+
+.metaSep {
+  color: var(--color-border-subtle);
+  font-size: var(--fontSize-xs);
+}
+
+.claimDate {
+  font-size: var(--fontSize-xs);
+  color: var(--color-text-tertiary);
+}
+
+.claimRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--spacing-3xs);
+  flex-shrink: 0;
+}
+
+.claimAmount {
+  margin: 0;
+  font-weight: 700;
+  font-size: var(--fontSize-l);
+  color: var(--color-text-primary);
+}
+
+/* Breakdown */
+.claimBreakdown {
+  margin-top: var(--spacing-s);
+  padding-top: var(--spacing-s);
+  border-top: var(--border-width-s) solid var(--color-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.breakdownRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--typography-bodySmall-fontSize);
+  color: var(--color-text-tertiary);
+}
+
+.breakdownBold {
+  color: var(--color-text-primary);
+  font-weight: 700;
+  border-top: var(--border-width-s) solid var(--color-border-subtle);
+  padding-top: var(--spacing-xs);
+}
+
+.green {
+  color: var(--color-status-success-default);
+  font-weight: 600;
+}

@@ -1,0 +1,226 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-m);
+  padding-bottom: var(--spacing-m);
+}
+
+.pageTitle {
+  font-size: var(--typography-heading4-fontSize);
+  color: var(--color-text-primary);
+}
+
+/* ID Card */
+.idCard {
+  background: linear-gradient(135deg, var(--color-background-primary-700) 0%, var(--color-background-primary-800) 100%);
+  border-radius: var(--border-radius-xl);
+  padding: var(--spacing-m);
+  color: var(--color-text-on-color);
+  box-shadow: var(--elevation-high);
+}
+
+.idCardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-m);
+}
+
+.idLabel {
+  margin: 0 0 2px;
+  font-size: var(--fontSize-xs);
+  opacity: 0.7;
+}
+
+.idName {
+  margin: 0;
+  font-size: var(--fontSize-l);
+  font-weight: 700;
+}
+
+.idGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-s);
+  margin-bottom: var(--spacing-m);
+}
+
+.idValueRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2xs);
+}
+
+.idValue {
+  margin: 0;
+  font-size: var(--fontSize-m);
+  font-weight: 600;
+}
+
+.copyBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: rgba(255,255,255,0.2);
+  border: none;
+  border-radius: var(--border-radius-xs);
+  cursor: pointer;
+  color: white;
+  transition: background var(--motion-duration-fast);
+}
+.copyBtn:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+.idFooter {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2xs);
+}
+
+.tcPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  background: rgba(255,255,255,0.25);
+  border-radius: var(--border-radius-s);
+  font-size: var(--fontSize-xs);
+  font-weight: 700;
+}
+
+.tcWord {
+  font-size: var(--fontSize-s);
+  font-weight: 600;
+  opacity: 0.75;
+}
+
+.idStatus {
+  margin-left: auto;
+  font-size: var(--fontSize-s);
+  color: #7ef8a4;
+  font-weight: 600;
+}
+
+/* Section */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.sectionTitle {
+  font-size: var(--fontSize-l);
+  color: var(--color-text-primary);
+}
+
+/* Profile */
+.profileRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-xs) var(--spacing-m);
+  gap: var(--spacing-xs);
+}
+
+.profileBorder {
+  border-bottom: var(--border-width-s) solid var(--color-border-subtle);
+}
+
+.profileLabel {
+  font-size: var(--typography-bodySmall-fontSize);
+  color: var(--color-text-tertiary);
+  flex-shrink: 0;
+}
+
+.profileValue {
+  font-size: var(--typography-bodySmall-fontSize);
+  color: var(--color-text-primary);
+  font-weight: 500;
+  text-align: right;
+}
+
+/* Support */
+.supportList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2xs);
+}
+
+.supportItem {
+  cursor: pointer;
+  transition: box-shadow var(--motion-duration-fast);
+}
+.supportItem:hover {
+  box-shadow: var(--elevation-mid);
+}
+
+.supportRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.supportLinkRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  color: var(--color-text-primary);
+  width: 100%;
+}
+
+.supportLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--color-text-primary);
+  font-size: var(--typography-bodySmall-fontSize);
+  font-weight: 500;
+}
+
+.chevron {
+  color: var(--color-text-tertiary);
+  font-size: var(--fontSize-l);
+}
+
+.idCardIcon {
+  font-size: 18px;
+}
+
+/* Sign out */
+.signOutSection {
+  margin-top: var(--spacing-xs);
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--color-background-inverse);
+  color: var(--color-text-on-color);
+  padding: var(--spacing-xs) var(--spacing-m);
+  border-radius: var(--border-radius-m);
+  font-size: var(--typography-bodySmall-fontSize);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2xs);
+  box-shadow: var(--elevation-high);
+  z-index: 200;
+  white-space: nowrap;
+  animation: toastIn var(--motion-duration-normal) var(--motion-easing-easeOut);
+  max-width: calc(480px - 2 * var(--spacing-s));
+  white-space: normal;
+  text-align: center;
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(8px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}

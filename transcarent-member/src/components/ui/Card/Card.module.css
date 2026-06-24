@@ -1,0 +1,24 @@
+.card {
+  background-color: var(--color-background-surface);
+  border-radius: var(--border-radius-l);
+  box-shadow: var(--elevation-low);
+}
+
+.padding-none { padding: 0; }
+.padding-sm { padding: var(--spacing-xs); }
+.padding-md { padding: var(--spacing-m); }
+.padding-lg { padding: var(--spacing-l); }
+
+.clickable {
+  cursor: pointer;
+  transition: box-shadow var(--motion-duration-normal) var(--motion-easing-ease),
+              transform var(--motion-duration-normal) var(--motion-easing-ease);
+}
+.clickable:hover {
+  box-shadow: var(--elevation-mid);
+  transform: translateY(-1px);
+}
+.clickable:active {
+  transform: translateY(0);
+  box-shadow: var(--elevation-low);
+}
