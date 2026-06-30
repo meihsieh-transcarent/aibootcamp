@@ -10,9 +10,9 @@ const AppShell: React.FC = () => {
 
   return (
     <div className={styles.shell}>
-      <TopBar />
-      <main className={styles.main}>
-        <div className={styles.content}>
+      {!isCare && <TopBar />}
+      <main className={[styles.main, isCare ? styles.mainFull : ''].filter(Boolean).join(' ')}>
+        <div className={[styles.content, isCare ? styles.contentFull : ''].filter(Boolean).join(' ')}>
           <Outlet />
         </div>
       </main>

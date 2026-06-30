@@ -13,3 +13,14 @@
   margin: 0 auto;
   padding: var(--spacing-m) var(--spacing-s);
 }
+
+.contentFull {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mainFull {
+  padding-top: 0;
+  padding-bottom: 0;
+}
